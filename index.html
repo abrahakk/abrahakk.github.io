@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Portfolio</title>
+<style>
+:root{--bg:#eef1f5;--panel:#fff;--ink:#0f1a2e;--mute:#5a6579;--line:#cfd6e2;--accent:#1d52d6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1220;--panel:#121c2f;--ink:#e8edf6;--mute:#9fadc4;--line:#263450;--accent:#7da2ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0b1220;--panel:#121c2f;--ink:#e8edf6;--mute:#9fadc4;--line:#263450;--accent:#7da2ff;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:900px;margin:auto;padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+nav{display:flex;flex-wrap:wrap;gap:20px}a{color:var(--accent)}
+header{padding-block:56px}h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.1;margin:0}
+section{border-top:1px solid var(--line);padding-block:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
+article{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px}
+ul{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}li{border:1px solid var(--line);background:var(--panel);padding:6px 14px;border-radius:4px}
+.empty{color:var(--mute);font-style:italic;font-weight:400}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header><h1><span class="empty">Your name</span></h1><p><span class="empty">Your title</span></p></header>
+<section id="about"><h2>About me</h2><p><span class="empty">Write about yourself</span></p></section>
+<section id="projects"><h2>Projects</h2><div class="grid"><article><h3><span class="empty">Project name</span></h3><p><span class="empty">Project description</span></p><span class="empty">Project link</span></article><article><h3><span class="empty">Project name</span></h3><p><span class="empty">Project description</span></p><span class="empty">Project link</span></article><article><h3><span class="empty">Project name</span></h3><p><span class="empty">Project description</span></p><span class="empty">Project link</span></article></div></section>
+<section id="skills"><h2>Skills</h2><p><span class="empty">Your skills</span></p></section>
+<section id="education"><h2>Education</h2><p><span class="empty">Your education</span></p></section>
+<section id="contact"><h2>Contact</h2><p><span class="empty">Your email</span></p><p><span class="empty">GitHub</span> &nbsp; <span class="empty">LinkedIn</span></p></section>
+</div>
+</body>
+</html>
