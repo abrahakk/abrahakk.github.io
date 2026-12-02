@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -52,6 +53,11 @@
     .btn.primary { background: linear-gradient(110deg, #3978d9, #4c9bba); color: white; border-color: transparent; box-shadow: 0 9px 30px var(--glow); }
     .btn:hover { transform: translateY(-2px); border-color: rgba(115,167,255,.6); }
     .hero-panel { border: 1px solid var(--line); background: linear-gradient(145deg, rgba(18,30,49,.92), rgba(10,17,30,.92)); padding: 24px; border-radius: 18px; box-shadow: 0 25px 80px rgba(0,0,0,.25); }
+    .profile-photo-wrap { display: flex; justify-content: center; margin: 2px 0 15px; }
+    .profile-photo { width: 118px; height: 118px; object-fit: cover; object-position: center 27%; border-radius: 50%; border: 2px solid rgba(115,167,255,.65); box-shadow: 0 0 34px rgba(83,142,255,.22); }
+    .demo-frame { width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin-top: 15px; background: #050a12; }
+    .demo-frame iframe { width: 100%; height: 100%; border: 0; }
+    .demo-note { font-size: .76rem !important; color: #8498b3 !important; margin-top: 9px !important; }
     .panel-head { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .78rem; margin-bottom: 22px; }
     .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 12px var(--accent-2); }
     .orbit { height: 190px; display: grid; place-items: center; position: relative; }
@@ -83,6 +89,8 @@
     .project-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 13px; }
     .tag { font-size: .7rem; color: var(--accent-2); border: 1px solid rgba(114,224,206,.25); background: rgba(114,224,206,.06); padding: 3px 8px; border-radius: 30px; }
     .project .stack { color: #8298b5; font-size: .78rem; margin-top: auto; padding-top: 22px; }
+    .project-actions { margin-top: 16px; gap: 9px; }
+    .project-actions .btn { padding: 8px 11px; font-size: .8rem; }
     .timeline { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
     .timeline-card .meta { color: var(--accent-2); font-size: .78rem; font-weight: 650; }
     .timeline-card h3 { margin: 8px 0 5px; }
@@ -120,7 +128,7 @@
       <a class="brand" href="#home">AK<span>.</span></a>
       <nav class="navlinks" id="navlinks" aria-label="Main navigation">
         <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a>
-        <a href="#experience">Background</a><a href="#research">Research</a><a href="#contact">Contact</a>
+        <a href="#experience">Background</a><a href="#credentials">Training</a><a href="#research">Research</a><a href="#contact">Contact</a>
       </nav>
       <button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
     </div>
@@ -140,6 +148,7 @@
         </div>
         <aside class="hero-panel" aria-label="Technical focus illustration">
           <div class="panel-head"><span class="dot"></span> SYSTEMS THINKING / ACTIVE FOCUS</div>
+          <div class="profile-photo-wrap"><img class="profile-photo" src="assets/abraha-profile.webp" alt="Portrait of Abraha Kuflu"></div>
           <div class="orbit">
             <span class="orbit-label l1">Learning</span>
             <span class="orbit-label l2">Robotics</span>
@@ -157,13 +166,14 @@
         <div class="about-grid">
           <div class="about-copy">
             <h2>Grounded in theory.<br>Driven by implementation.</h2>
-            <p>I am a Computer Science student at the University of the People and work on machine learning and big-data projects at the Information Network Security Administration (INSA).</p>
-            <p>My approach is to understand the mathematical and computational ideas behind a method, implement them carefully, and evaluate their behavior through experiments. I am particularly interested in autonomous agents that learn to make decisions in uncertain and changing environments.</p>
+            <p>I am a student in the Statistics Department at Addis Ababa University (AAU), with a strong interest in machine learning, deep learning, and computational methods. I also study Computer Science through the University of the People and work on machine-learning and big-data projects at the Information Network Security Administration (INSA).</p>
+            <p>My approach is to understand the mathematical and computational ideas behind a method, implement them carefully, and evaluate its behavior through rigorous experiments. I am particularly interested in statistical learning, autonomous agents, and intelligent systems that make decisions in uncertain and changing environments.</p>
           </div>
           <div class="fact-list">
             <div class="fact"><small>Current direction</small><strong>Machine Learning Engineering & Deep RL</strong></div>
             <div class="fact"><small>Professional experience</small><strong>INSA — ML and big-data project work</strong></div>
-            <div class="fact"><small>Education</small><strong>University of the People — Computer Science</strong></div>
+            <div class="fact"><small>Education</small><strong>Addis Ababa University — Statistics</strong></div>
+            <div class="fact"><small>Additional study</small><strong>University of the People — Computer Science</strong></div>
             <div class="fact"><small>Primary language</small><strong>Python</strong></div>
           </div>
         </div>
@@ -177,11 +187,15 @@
         <p class="section-intro">A developing engineering toolkit spanning learning algorithms, experimentation, and deployment infrastructure.</p>
         <div class="skills">
           <article class="skill-card"><div class="skill-mark">01</div><h3>Machine Learning</h3><p>Model development, data processing, classical ML workflows, and evaluation.</p></article>
-          <article class="skill-card"><div class="skill-mark">02</div><h3>Deep Learning</h3><p>Neural networks, PyTorch, and deep-learning experimentation.</p></article>
-          <article class="skill-card"><div class="skill-mark">03</div><h3>Reinforcement Learning</h3><p>DQN, PPO, A2C, value estimation, policy learning, and agent evaluation.</p></article>
-          <article class="skill-card"><div class="skill-mark">04</div><h3>Robotics & Multi-Agent Systems</h3><p>Robot simulation, autonomous exploration, coordination, and communication.</p></article>
-          <article class="skill-card"><div class="skill-mark">05</div><h3>ML Engineering</h3><p>FastAPI, Docker, Redis, model serving, and reproducible workflows.</p></article>
-          <article class="skill-card"><div class="skill-mark">06</div><h3>Data Engineering</h3><p>Apache Spark, Kafka, data pipelines, and distributed processing concepts.</p></article>
+          <article class="skill-card"><div class="skill-mark">02</div><h3>Deep Learning Architectures</h3><p>GANs, CNNs, autoencoders, deep belief networks (DBNs), and neural-network fundamentals.</p></article>
+          <article class="skill-card"><div class="skill-mark">03</div><h3>Natural Language Processing</h3><p>RNNs, bidirectional RNNs (BiRNNs), LSTMs, GRUs, and Transformer architectures.</p></article>
+          <article class="skill-card"><div class="skill-mark">04</div><h3>Computer Vision</h3><p>Convolutional neural networks (CNNs), Vision Transformers (ViTs), and image representation learning.</p></article>
+          <article class="skill-card"><div class="skill-mark">05</div><h3>Reinforcement Learning</h3><p>DQN, PPO, A2C, value estimation, policy learning, and agent evaluation.</p></article>
+          <article class="skill-card"><div class="skill-mark">06</div><h3>Robotics & Multi-Agent Systems</h3><p>Robot simulation, autonomous exploration, coordination, and communication.</p></article>
+          <article class="skill-card"><div class="skill-mark">07</div><h3>ML Engineering</h3><p>FastAPI, Docker, Redis, model serving, and reproducible workflows.</p></article>
+          <article class="skill-card"><div class="skill-mark">08</div><h3>Data Engineering</h3><p>Apache Spark, Kafka, data pipelines, and distributed processing concepts.</p></article>
+          <article class="skill-card"><div class="skill-mark">09</div><h3>Mathematics & Statistics for ML</h3><p>Linear algebra, multivariable calculus, probability, statistical inference, regression, optimization, and numerical methods.</p></article>
+          <article class="skill-card"><div class="skill-mark">10</div><h3>Model Evaluation & Experimental Design</h3><p>Train/validation/test methodology, cross-validation, classification and regression metrics, uncertainty, confidence intervals, hypothesis testing, and error analysis.</p></article>
         </div>
       </div>
     </section>
@@ -196,7 +210,14 @@
             <div class="project-top"><span class="tag">Ongoing · Robotics / MARL</span><span>↗</span></div>
             <h3>ARES</h3>
             <p>Autonomous Reinforcement Learning Exploration System: a multi-robot project exploring navigation, communication, coordination, and exploration in uncertain environments.</p>
-            <div class="stack">Webots · Python · Reinforcement Learning · FastAPI · Redis · Docker</div>
+            <div class="stack">Webots · Python · PyTorch · NumPy · Reinforcement Learning · FastAPI · Redis · Docker</div>
+            <div class="actions project-actions">
+              <a class="btn" href="https://github.com/abrahakk/ARES" target="_blank" rel="noopener noreferrer">ARES source code ↗</a>
+              <a class="btn" href="https://hub.docker.com/u/abrahakk" target="_blank" rel="noopener noreferrer">Docker Hub profile ↗</a>
+            </div>
+            <div class="demo-frame">
+</div>
+            <p class="demo-note">External Webots multi-robot reference demo by Ossaba Tech. This is not a recording of ARES; replace it with an original ARES demonstration when available.</p>
           </article>
           <article class="project">
             <div class="project-top"><span class="tag">Deep Reinforcement Learning</span><span>↗</span></div>
@@ -231,9 +252,33 @@
             <p>Selected for project work involving machine learning and big-data technologies; current work includes reinforcement-learning development.</p>
           </article>
           <article class="timeline-card">
-            <div class="meta">Education · In progress</div>
-            <h3>University of the People</h3>
-            <p>Computer Science studies, building foundations in programming, mathematics, computer systems, and software engineering.</p>
+            <div class="meta">Education · Current</div>
+            <h3>Addis Ababa University — Statistics Department</h3>
+            <p>Statistics studies with an interest in mathematical statistics, computational methods, statistical learning, and data-driven modelling.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="meta">Additional education</div>
+            <h3>University of the People — Computer Science</h3>
+            <p>Computer Science coursework supporting foundations in programming, algorithms, computer systems, and software engineering.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="wrap">
+        <div class="section-kicker">05 / Training & credentials</div>
+        <h2>Selected training</h2>
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="meta">Deep Learning Project</div>
+            <h3>WorldQuant University</h3>
+            <p>Deep learning project credential. <a href="https://www.credly.com/users/abraha-kiflegergis" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">View credential on Credly ↗</a></p>
+          </article>
+          <article class="timeline-card">
+            <div class="meta">Additional training</div>
+            <h3>Udacity & Hugging Face</h3>
+            <p>Data Analysis training, Artificial Intelligence training, and a Reinforcement Learning project in progress.</p>
           </article>
         </div>
       </div>
@@ -241,7 +286,7 @@
 
     <section id="research">
       <div class="wrap">
-        <div class="section-kicker">05 / Research interests</div>
+        <div class="section-kicker">06 / Research interests</div>
         <h2>Questions that motivate my work</h2>
         <p class="section-intro">I am interested in how learning agents can perceive, reason, coordinate, and act reliably in complex environments.</p>
         <div class="interest-list">
@@ -255,7 +300,7 @@
     <section id="contact">
       <div class="wrap">
         <div class="contact-box">
-          <div><div class="section-kicker">06 / Contact</div><h2>Let's connect.</h2><p>For collaboration, technical discussion, or professional opportunities, find me on GitHub.</p></div>
+          <div><div class="section-kicker">07 / Contact</div><h2>Let's connect.</h2><p>For collaboration, technical discussion, or professional opportunities, find me on GitHub.</p></div>
           <a class="btn primary" href="https://github.com/abrahakk" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a>
         </div>
       </div>
