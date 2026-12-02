@@ -96,6 +96,9 @@
     .interest-list span { border: 1px solid var(--line); color: #c3d1e4; background: rgba(14,22,38,.75); padding: 8px 13px; border-radius: 30px; font-size: .88rem; }
     .contact-box { padding: 32px; border: 1px solid rgba(115,167,255,.25); border-radius: 17px; background: linear-gradient(115deg, rgba(32,67,112,.24), rgba(14,22,38,.8)); display: flex; justify-content: space-between; align-items: center; gap: 25px; }
     .contact-box p { color: var(--muted); margin: 0; }
+    .contact-links { margin-top: 20px; flex-wrap: wrap; }
+    .disabled-link { opacity: .58; cursor: default; pointer-events: none; }
+
     footer { padding: 28px 0 38px; color: #778aa5; font-size: .82rem; }
     .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
@@ -296,8 +299,17 @@
     <section id="contact">
       <div class="wrap">
         <div class="contact-box">
-          <div><div class="section-kicker">07 / Contact</div><h2>Let's connect.</h2><p>For collaboration, technical discussion, or professional opportunities, find me on GitHub.</p></div>
-          <a class="btn primary" href="https://github.com/abrahakk" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a>
+          <div>
+            <div class="section-kicker">07 / Contact</div>
+            <h2>Let's connect.</h2>
+            <p>For collaboration, technical discussion, or professional opportunities, feel free to reach out or explore my work.</p>
+            <div class="actions contact-links">
+              <a class="btn primary" href="mailto:gebrehiwotkiflegergis@gmail.com">Email me ↗</a>
+              <a class="btn" href="https://github.com/abrahakk" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="btn" href="https://huggingface.co/abraha-1259" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
+              <span class="btn disabled-link" aria-disabled="true" title="LinkedIn profile link will be added after the account is created">LinkedIn · coming soon</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
